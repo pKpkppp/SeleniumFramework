@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="1" failed="0" skipped="3">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-10T20:31:15 IST" name="Default suite" finished-at="2025-06-10T20:31:47 IST" duration-ms="31901">
+    <groups>
+      <group name="settings">
+        <method signature="GroupClientOrderSettingsTests.openSettingsIcon()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" name="openSettingsIcon" class="com.gts.tests.GroupClientOrderSettingsTests"/>
+      </group> <!-- settings -->
+      <group name="userSection">
+        <method signature="GroupClientOrderSettingsTests.openUserSection()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" name="openUserSection" class="com.gts.tests.GroupClientOrderSettingsTests"/>
+      </group> <!-- userSection -->
+      <group name="orderSection">
+        <method signature="GroupClientOrderSettingsTests.openOrdersSection()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" name="openOrdersSection" class="com.gts.tests.GroupClientOrderSettingsTests"/>
+      </group> <!-- orderSection -->
+      <group name="login">
+        <method signature="GroupClientOrderSettingsTests.performLoginAndClientSelection()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" name="performLoginAndClientSelection" class="com.gts.tests.GroupClientOrderSettingsTests"/>
+      </group> <!-- login -->
+    </groups>
+    <test started-at="2025-06-10T20:31:15 IST" name="Default test" finished-at="2025-06-10T20:31:47 IST" duration-ms="31901">
+      <class name="com.gts.tests.GroupClientOrderSettingsTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" started-at="2025-06-10T20:31:16 IST" name="setup" finished-at="2025-06-10T20:31:20 IST" duration-ms="4692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="performLoginAndClientSelection()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" started-at="2025-06-10T20:31:20 IST" name="performLoginAndClientSelection" finished-at="2025-06-10T20:31:47 IST" duration-ms="26929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performLoginAndClientSelection -->
+        <test-method signature="openOrdersSection()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" started-at="2025-06-10T20:31:47 IST" name="openOrdersSection" depends-on-groups="login" finished-at="2025-06-10T20:31:47 IST" duration-ms="2" status="SKIP">
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Login failed. Skipping test.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Login failed. Skipping test.
+at com.gts.tests.GroupClientOrderSettingsTests.skipIfLoginFailed(GroupClientOrderSettingsTests.java:31)
+at com.gts.tests.GroupClientOrderSettingsTests.openOrdersSection(GroupClientOrderSettingsTests.java:69)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openOrdersSection -->
+        <test-method signature="openSettingsIcon()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" started-at="2025-06-10T20:31:47 IST" name="openSettingsIcon" depends-on-groups="login" finished-at="2025-06-10T20:31:47 IST" duration-ms="2" status="SKIP">
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Login failed. Skipping test.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Login failed. Skipping test.
+at com.gts.tests.GroupClientOrderSettingsTests.skipIfLoginFailed(GroupClientOrderSettingsTests.java:31)
+at com.gts.tests.GroupClientOrderSettingsTests.openSettingsIcon(GroupClientOrderSettingsTests.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openSettingsIcon -->
+        <test-method signature="openUserSection()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" started-at="2025-06-10T20:31:47 IST" name="openUserSection" depends-on-groups="settings, login" finished-at="2025-06-10T20:31:47 IST" duration-ms="1" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method GroupClientOrderSettingsTests.openUserSection()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50] depends on not successfully finished methods in group "settings"]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method GroupClientOrderSettingsTests.openUserSection()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50] depends on not successfully finished methods in group "settings"
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openUserSection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gts.tests.GroupClientOrderSettingsTests@179ece50]" started-at="2025-06-10T20:31:47 IST" name="tearDown" finished-at="2025-06-10T20:31:47 IST" duration-ms="200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.gts.tests.GroupClientOrderSettingsTests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

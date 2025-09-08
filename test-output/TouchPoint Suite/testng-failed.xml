@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [TouchPoint Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="TouchPointLogin(failed)">
+    <classes>
+      <class name="com.gts.tests.GroupDemoTPTests">
+        <methods>
+          <include name="verifyPartMasterPageLoad"/>
+          <include name="verifyAddOrderNavigation"/>
+          <include name="teardown"/>
+          <include name="verifyEditPartFunctionality"/>
+          <include name="verifySearchPartFunctionality"/>
+          <include name="verifyDeletePartFunctionality"/>
+          <include name="setup"/>
+          <include name="verifyAddButtonFunctionality"/>
+          <include name="verifyAddPartEntry"/>
+        </methods>
+      </class> <!-- com.gts.tests.GroupDemoTPTests -->
+    </classes>
+  </test> <!-- TouchPointLogin(failed) -->
+</suite> <!-- Failed suite [TouchPoint Suite] -->

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Regression Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Group Demo TP Test(failed)">
+    <classes>
+      <class name="com.gts.tests.GroupDemoTPTests">
+        <methods>
+          <include name="verifyPartMasterPageLoad"/>
+          <include name="verifyAddOrderNavigation"/>
+          <include name="teardown"/>
+          <include name="verifyEditPartFunctionality"/>
+          <include name="verifySearchPartFunctionality"/>
+          <include name="verifyDeletePartFunctionality"/>
+          <include name="setup"/>
+          <include name="verifyAddButtonFunctionality"/>
+          <include name="verifyAddPartEntry"/>
+        </methods>
+      </class> <!-- com.gts.tests.GroupDemoTPTests -->
+    </classes>
+  </test> <!-- Group Demo TP Test(failed) -->
+  <test thread-count="5" name="Login Assertion Test(failed)">
+    <classes>
+      <class name="com.gts.tests.LoginAssertion">
+        <methods>
+          <include name="verifyLoginFunctionality"/>
+        </methods>
+      </class> <!-- com.gts.tests.LoginAssertion -->
+    </classes>
+  </test> <!-- Login Assertion Test(failed) -->
+</suite> <!-- Failed suite [Regression Test Suite] -->

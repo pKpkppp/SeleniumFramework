@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TouchPoint Suite">
+
+  <test name="LoginTest">
+    <classes>
+      <class name="com.gts.tests.TouchPointSoftAssertTest"/>
+    </classes>
+  </test>
+
+  <test name="TouchPointLogin">
+    <classes>
+      <class name="com.gts.tests.GroupDemoTPTests"/>
+    </classes>
+  </test>
+
+</suite>
+ 
